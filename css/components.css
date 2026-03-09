@@ -1,0 +1,813 @@
+/* ===== COMPONENTS.CSS — Premium UI components ===== */
+
+/* ---------- Scroll Progress Bar ---------- */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  z-index: 999;
+  transition: width 0.1s linear;
+}
+
+/* ---------- Back to Top ---------- */
+.back-to-top {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 190;
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: var(--text);
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition: opacity 0.3s, visibility 0.3s, transform 0.3s, background 0.2s, border-color 0.2s;
+}
+.back-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.back-to-top:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+/* ---------- Enhanced Brand Logos Row ---------- */
+.brand-logos-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+  align-items: center;
+  padding: 1.2rem 0;
+}
+.brand-logo-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--glass-soft);
+  padding: 0.45rem 1rem;
+  color: var(--muted);
+  font-weight: 700;
+  font-size: 0.88rem;
+  letter-spacing: 0.04em;
+  transition: border-color 0.25s, color 0.25s, background 0.25s, transform 0.25s;
+  cursor: default;
+}
+.brand-logo-item:hover {
+  border-color: var(--accent-2);
+  color: var(--text);
+  transform: translateY(-2px);
+}
+.brand-logo-item svg {
+  width: 18px;
+  height: 18px;
+  opacity: 0.7;
+}
+
+/* ---------- Featured Car Badge ---------- */
+.featured-badge {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 2;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--accent), #e8173a);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* ---------- Wishlist Heart Button ---------- */
+.wishlist-btn {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 3;
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 50%;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  color: #fff;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: background 0.25s, transform 0.25s;
+}
+.wishlist-btn:hover {
+  background: rgba(255, 58, 82, 0.35);
+  transform: scale(1.12);
+}
+.wishlist-btn.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  animation: heartBeat 0.8s ease;
+}
+.wishlist-btn svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.wishlist-btn.active svg {
+  fill: #fff;
+}
+
+/* ---------- Enhanced Car Card ---------- */
+.car-card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.car-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(56, 162, 255, 0.45);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.3), 0 0 18px rgba(56,162,255,0.08);
+}
+.car-card .car-img-wrap {
+  position: relative;
+  overflow: hidden;
+}
+.car-card .car-img-wrap img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  transition: transform 0.55s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.car-card:hover .car-img-wrap img {
+  transform: scale(1.07);
+}
+
+/* Spec icons */
+.spec-list-icons {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.85rem;
+}
+.spec-list-icons li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.22rem 0.65rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+.spec-list-icons li svg {
+  width: 14px;
+  height: 14px;
+  opacity: 0.7;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Price highlight */
+.price-tag {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.35rem;
+  letter-spacing: 0.03em;
+  background: linear-gradient(135deg, #9bc6fa, #6ba6e8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0.3rem 0 0.7rem;
+}
+
+/* View Details CTA */
+.btn-details {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.btn-details svg {
+  width: 14px;
+  height: 14px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2.5;
+  transition: transform 0.25s;
+}
+.btn-details:hover svg {
+  transform: translateX(3px);
+}
+
+/* ---------- Advanced Filter Bar ---------- */
+.advanced-filter-bar {
+  display: grid;
+  grid-template-columns: 1.5fr repeat(4, 1fr) auto;
+  gap: 0.7rem;
+  margin-bottom: 1.5rem;
+  align-items: end;
+}
+.filter-group {
+  display: grid;
+  gap: 0.3rem;
+}
+.filter-group label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.filter-group input,
+.filter-group select {
+  width: 100%;
+  padding: 0.62rem 0.75rem;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: rgba(13, 22, 34, 0.55);
+  color: var(--text);
+  font-size: 0.88rem;
+}
+body.light-theme .filter-group input,
+body.light-theme .filter-group select {
+  background: rgba(255, 255, 255, 0.75);
+}
+.filter-group input:focus,
+.filter-group select:focus {
+  outline: 2px solid rgba(63, 132, 213, 0.82);
+}
+
+/* Price Range Slider */
+.price-range-wrap {
+  display: grid;
+  gap: 0.35rem;
+}
+.price-range-wrap input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--accent-2), var(--accent));
+  outline: none;
+  border: none;
+  padding: 0;
+}
+.price-range-wrap input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid var(--accent-2);
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+}
+.price-range-wrap input[type="range"]::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid var(--accent-2);
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+}
+.price-range-value {
+  font-size: 0.82rem;
+  color: var(--accent-2);
+  font-weight: 700;
+}
+
+/* Filter Reset */
+.btn-reset-filters {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--glass-soft);
+  color: var(--muted);
+  padding: 0.62rem 0.9rem;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 700;
+  transition: color 0.2s, border-color 0.2s;
+}
+.btn-reset-filters:hover {
+  color: var(--text);
+  border-color: var(--accent);
+}
+
+/* ---------- Pagination ---------- */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 2rem;
+}
+.pagination-btn {
+  min-width: 40px;
+  height: 40px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--glass-soft);
+  color: var(--muted);
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  display: inline-grid;
+  place-items: center;
+  transition: all 0.2s;
+}
+.pagination-btn:hover {
+  border-color: var(--accent-2);
+  color: var(--text);
+}
+.pagination-btn.active {
+  background: linear-gradient(135deg, var(--accent), #c40f27);
+  border-color: var(--accent);
+  color: #fff;
+}
+.pagination-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+/* ---------- Enhanced Quick View Modal ---------- */
+.car-modal .modal-content {
+  max-height: 85vh;
+  overflow-y: auto;
+}
+.modal-hero-img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  margin-bottom: 1rem;
+}
+.modal-car-name {
+  font-size: 1.5rem;
+  margin-bottom: 0.25rem;
+}
+.modal-car-price {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.4rem;
+  background: linear-gradient(135deg, #9bc6fa, #6ba6e8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 0.75rem;
+}
+.modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+.modal-actions .btn {
+  font-size: 0.88rem;
+}
+
+/* ---------- Wishlist & Recently Viewed Section ---------- */
+.recently-viewed-section {
+  padding: 3rem 0;
+}
+.recently-viewed-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+.recently-viewed-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--glass-soft);
+  overflow: hidden;
+  transition: transform 0.25s, border-color 0.25s;
+  cursor: pointer;
+}
+.recently-viewed-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-2);
+}
+.recently-viewed-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+.recently-viewed-card .rv-body {
+  padding: 0.7rem;
+}
+.recently-viewed-card .rv-body h4 {
+  font-size: 0.95rem;
+}
+.recently-viewed-card .rv-body p {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+/* ---------- Nav Wishlist Counter ---------- */
+.nav-wishlist-btn {
+  position: relative;
+}
+.wishlist-count {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  line-height: 1;
+}
+.wishlist-count:empty,
+.wishlist-count[data-count="0"] {
+  display: none;
+}
+
+/* ---------- Professional Footer ---------- */
+.pro-footer {
+  margin-top: 2rem;
+  border-top: 1px solid var(--line);
+  background: var(--glass);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+.pro-footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr repeat(4, 1fr);
+  gap: 1.5rem;
+  padding: 2.8rem 0 1.5rem;
+}
+.pro-footer-grid h4 {
+  font-family: "Bebas Neue", sans-serif;
+  letter-spacing: 0.06em;
+  margin-bottom: 0.6rem;
+  font-size: 1rem;
+}
+.pro-footer-grid ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.pro-footer-grid a,
+.pro-footer-grid p,
+.pro-footer-grid li {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.88rem;
+  line-height: 1.85;
+}
+.pro-footer-grid a:hover {
+  color: var(--text);
+}
+.footer-brand-desc {
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin-top: 0.4rem;
+  line-height: 1.6;
+}
+
+/* Newsletter */
+.newsletter-form {
+  display: flex;
+  gap: 0.4rem;
+  margin-top: 0.7rem;
+}
+.newsletter-form input {
+  flex: 1;
+  padding: 0.55rem 0.75rem;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: rgba(13, 22, 34, 0.55);
+  color: var(--text);
+  font-size: 0.85rem;
+}
+body.light-theme .newsletter-form input {
+  background: rgba(255, 255, 255, 0.75);
+}
+.newsletter-form button {
+  padding: 0.55rem 0.85rem;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--accent), #c40f27);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.newsletter-form button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(255, 58, 82, 0.3);
+}
+
+/* Social Icons */
+.social-icons {
+  display: flex;
+  gap: 0.55rem;
+  margin-top: 0.7rem;
+}
+.social-icon {
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  display: inline-grid;
+  place-items: center;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 700;
+  transition: border-color 0.2s, color 0.2s, background 0.2s;
+}
+.social-icon:hover {
+  border-color: var(--accent-2);
+  color: var(--text);
+  background: rgba(56, 162, 255, 0.1);
+}
+
+/* Footer bottom */
+.footer-bottom {
+  text-align: center;
+  color: var(--muted);
+  border-top: 1px solid rgba(122, 156, 198, 0.18);
+  padding: 0.9rem 0 1.2rem;
+  font-size: 0.85rem;
+}
+.footer-bottom a {
+  color: var(--muted);
+  text-decoration: none;
+}
+.footer-bottom a:hover {
+  color: var(--text);
+}
+
+/* ---------- Car Details Page ---------- */
+.car-hero-section {
+  padding: 2rem 0 3rem;
+}
+.car-hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+.gallery-main {
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #08111d;
+}
+.gallery-main img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+.gallery-thumbs {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+.gallery-thumb {
+  width: 72px;
+  height: 48px;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  overflow: hidden;
+  cursor: pointer;
+  transition: border-color 0.2s;
+  opacity: 0.6;
+}
+.gallery-thumb.active, .gallery-thumb:hover {
+  border-color: var(--accent-2);
+  opacity: 1;
+}
+.gallery-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.car-info-panel {
+  display: grid;
+  gap: 1rem;
+}
+.car-detail-name {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+}
+.car-detail-price {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2rem;
+  background: linear-gradient(135deg, #9bc6fa, var(--accent-2));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Specs Table */
+.specs-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.specs-table th,
+.specs-table td {
+  border-bottom: 1px solid var(--line);
+  padding: 0.7rem 0.6rem;
+  text-align: left;
+}
+.specs-table th {
+  color: var(--muted);
+  font-weight: 700;
+  width: 40%;
+}
+
+/* Features List */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 0.8rem;
+}
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--glass-soft);
+  color: var(--text);
+  font-size: 0.9rem;
+}
+.feature-item svg {
+  width: 18px;
+  height: 18px;
+  color: #4dc47d;
+  flex-shrink: 0;
+}
+
+/* Dealer Card */
+.dealer-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: linear-gradient(160deg, var(--surface), var(--surface-2));
+  padding: 1.2rem;
+  box-shadow: var(--shadow);
+}
+
+/* Related Cars */
+.related-cars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+/* ---------- Compare Page ---------- */
+.compare-page-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.compare-car-slot {
+  border: 2px dashed var(--line);
+  border-radius: var(--radius);
+  padding: 1.2rem;
+  min-height: 200px;
+  display: grid;
+  place-items: center;
+  transition: border-color 0.25s;
+  text-align: center;
+}
+.compare-car-slot.filled {
+  border-style: solid;
+  border-color: var(--accent-2);
+  background: var(--glass-soft);
+}
+.compare-car-slot select {
+  width: 100%;
+  padding: 0.55rem;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: rgba(13, 22, 34, 0.55);
+  color: var(--text);
+  margin-top: 0.5rem;
+}
+body.light-theme .compare-car-slot select {
+  background: rgba(255, 255, 255, 0.75);
+}
+
+/* ---------- WhatsApp Button ---------- */
+.whatsapp-float {
+  position: fixed;
+  bottom: 2rem;
+  left: 2rem;
+  z-index: 190;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #25d366;
+  color: #fff;
+  border: none;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.35);
+  transition: transform 0.25s, box-shadow 0.25s;
+  text-decoration: none;
+}
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 28px rgba(37, 211, 102, 0.45);
+}
+.whatsapp-float svg {
+  width: 26px;
+  height: 26px;
+  fill: #fff;
+}
+
+/* ---------- EMI Visual ---------- */
+.emi-visual {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-top: 1rem;
+  align-items: center;
+}
+.emi-chart {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  position: relative;
+  margin: 0 auto;
+}
+.emi-breakdown {
+  display: grid;
+  gap: 0.5rem;
+}
+.emi-breakdown-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+.emi-breakdown-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 980px) {
+  .advanced-filter-bar {
+    grid-template-columns: 1fr 1fr;
+  }
+  .pro-footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .car-hero-grid {
+    grid-template-columns: 1fr;
+  }
+  .emi-visual {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .advanced-filter-bar {
+    grid-template-columns: 1fr;
+  }
+  .pro-footer-grid {
+    grid-template-columns: 1fr;
+  }
+  .back-to-top {
+    bottom: 5rem;
+    right: 1rem;
+  }
+}

@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrs Display | Premium Automotive Marketplace</title>
+  <meta name="description" content="Discover verified premium cars with transparent pricing, financing tools, and concierge support at Carrs Display.">
+  <meta name="keywords" content="car marketplace, premium cars, luxury cars, financing, test drive, dealership, electric cars">
+  <meta property="og:title" content="Carrs Display | Premium Automotive Marketplace">
+  <meta property="og:description" content="Shop, compare, and finance premium cars with a modern digital dealership experience.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://carrsdisplay.com/">
+  <meta property="og:image" content="images/car1.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Schema.org structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoDealer",
+    "name": "Carrs Display",
+    "description": "Premium automotive marketplace with verified inventory, transparent pricing, and concierge support.",
+    "url": "https://carrsdisplay.com",
+    "telephone": "+1-415-555-0148",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "450 Market Street",
+      "addressLocality": "San Francisco",
+      "addressRegion": "CA",
+      "postalCode": "94105",
+      "addressCountry": "US"
+    },
+    "openingHours": "Mo-Sa 09:00-20:00",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "12000"
+    }
+  }
+  </script>
+</head>
+<body class="page-home">
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="index.html">Carrs Display</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="compare.html">Compare</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchToggle" type="button" aria-expanded="false" aria-controls="navSearch" aria-label="Toggle search">
+          <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="6.5"></circle>
+            <path d="M16 16l5 5"></path>
+          </svg>
+          <span class="sr-only">Toggle search</span>
+        </button>
+        <button class="icon-btn nav-wishlist-btn" type="button" aria-label="Wishlist" onclick="location.href='#inventory'">
+          <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 1 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z" fill="none" stroke="currentColor" stroke-width="1.9"></path>
+          </svg>
+          <span class="wishlist-count" id="wishlistCount" data-count="0"></span>
+        </button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to light theme">
+          <svg class="icon-svg theme-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle class="sun-core" cx="12" cy="12" r="4.2"></circle>
+            <path class="sun-rays" d="M12 2.5v2.3M12 19.2v2.3M21.5 12h-2.3M4.8 12H2.5M18.7 5.3l-1.7 1.7M7 17l-1.7 1.7M18.7 18.7L17 17M7 7L5.3 5.3"></path>
+            <path class="moon-shape" d="M15.8 3.5a8.5 8.5 0 1 0 4.7 15.6A7.2 7.2 0 1 1 15.8 3.5z"></path>
+          </svg>
+          <span class="sr-only">Switch theme</span>
+        </button>
+      </div>
+    </nav>
+    <div class="nav-search" id="navSearch">
+      <form class="container nav-search-form" id="navSearchForm" role="search">
+        <label for="navSearchInput" class="sr-only">Search site</label>
+        <input type="search" id="navSearchInput" placeholder="Search cars, financing, test drive..." autocomplete="off">
+        <button class="btn btn-sm" type="submit">Go</button>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Verified Dealer Badge | 12,000+ Buyers</p>
+          <h1>Find, Compare, And Finance Premium Cars Online</h1>
+          <p>Marketplace-grade inventory with dealership trust. Transparent pricing, quick finance pre-check, and doorstep test drives.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#inventory">Explore Inventory</a>
+            <a class="btn btn-ghost" href="contact.html#test-drive">Book Test Drive</a>
+          </div>
+          <ul class="hero-trust-list" aria-label="Trust highlights">
+            <li>✓ Verified Multi-Point Inspection</li>
+            <li>✓ 7-Day Return Promise</li>
+            <li>✓ Instant Finance Options</li>
+          </ul>
+        </div>
+        <div class="hero-panel reveal">
+          <section class="carousel" id="homeCarousel" aria-roledescription="carousel" aria-label="Featured cars carousel">
+            <div class="carousel-track">
+              <article class="carousel-slide is-active" data-index="0">
+                <img src="images/car1.png" width="1200" height="675" loading="eager" alt="Performance red sedan">
+                <div class="carousel-caption"><h3>SportLine GT</h3><p>From $48,000</p></div>
+              </article>
+              <article class="carousel-slide" data-index="1">
+                <img src="images/car2.png" width="1200" height="675" loading="lazy" alt="Black premium SUV">
+                <div class="carousel-caption"><h3>UrbanX SUV</h3><p>From $58,000</p></div>
+              </article>
+              <article class="carousel-slide" data-index="2">
+                <img src="images/car3.png" width="1200" height="675" loading="lazy" alt="Silver sports coupe">
+                <div class="carousel-caption"><h3>Velocity Coupe</h3><p>From $62,000</p></div>
+              </article>
+              <article class="carousel-slide" data-index="3">
+                <img src="images/car4.png" width="1200" height="675" loading="lazy" alt="Luxury blue sedan">
+                <div class="carousel-caption"><h3>Aero Lux</h3><p>From $71,000</p></div>
+              </article>
+              <article class="carousel-slide" data-index="4">
+                <img src="images/car5.png" width="1200" height="675" loading="lazy" alt="Red sedan upgraded">
+                <div class="carousel-caption"><h3>SportLine GT Plus</h3><p>From $54,000</p></div>
+              </article>
+              <article class="carousel-slide" data-index="5">
+                <img src="images/car6.png" width="1200" height="675" loading="lazy" alt="Premium SUV signature">
+                <div class="carousel-caption"><h3>UrbanX Signature</h3><p>From $64,000</p></div>
+              </article>
+            </div>
+            <button class="carousel-control prev" type="button" aria-label="Previous slide" data-action="prev">&#10094;</button>
+            <button class="carousel-control next" type="button" aria-label="Next slide" data-action="next">&#10095;</button>
+            <div class="carousel-dots" role="tablist" aria-label="Carousel navigation">
+              <button class="dot is-active" role="tab" aria-label="Go to slide 1" aria-selected="true" data-slide="0"></button>
+              <button class="dot" role="tab" aria-label="Go to slide 2" aria-selected="false" data-slide="1"></button>
+              <button class="dot" role="tab" aria-label="Go to slide 3" aria-selected="false" data-slide="2"></button>
+              <button class="dot" role="tab" aria-label="Go to slide 4" aria-selected="false" data-slide="3"></button>
+              <button class="dot" role="tab" aria-label="Go to slide 5" aria-selected="false" data-slide="4"></button>
+              <button class="dot" role="tab" aria-label="Go to slide 6" aria-selected="false" data-slide="5"></button>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TRUST & BRANDS ===== -->
+    <section class="trust-strip section-sm reveal" aria-label="Trust signals">
+      <div class="container trust-grid">
+        <article class="trust-card">
+          <p class="badge">Verified Dealer</p>
+          <h3>DealerShield Certified</h3>
+          <p>100% history checks and legal documentation before listing.</p>
+        </article>
+        <article class="trust-card">
+          <h3 class="stat-number" data-target="12000">0</h3>
+          <p>Happy Customers</p>
+        </article>
+        <article class="trust-card">
+          <h3 class="stat-number" data-target="480">0</h3>
+          <p>Cars Delivered This Month</p>
+        </article>
+        <article class="trust-card">
+          <h3 class="stat-number" data-target="48" data-decimal="1">0</h3>
+          <p>Average Rating / 5</p>
+        </article>
+      </div>
+      <div class="container brand-logos-row" aria-label="Partner brands">
+        <span class="brand-logo-item">BMW</span>
+        <span class="brand-logo-item">Audi</span>
+        <span class="brand-logo-item">Tesla</span>
+        <span class="brand-logo-item">Mercedes</span>
+        <span class="brand-logo-item">Volvo</span>
+        <span class="brand-logo-item">Lexus</span>
+        <span class="brand-logo-item">Porsche</span>
+        <span class="brand-logo-item">Jaguar</span>
+      </div>
+      <hr class="neon-line container">
+    </section>
+
+    <!-- ===== INVENTORY ===== -->
+    <section class="section container reveal" id="inventory">
+      <div class="section-heading section-heading-split">
+        <div>
+          <h2>Browse Inventory</h2>
+          <p>Filter by preference, compare instantly, and inspect key specs.</p>
+        </div>
+      </div>
+
+      <!-- Advanced filter bar -->
+      <div class="advanced-filter-bar" role="search" aria-label="Filter cars">
+        <div class="filter-group">
+          <label for="carSearch">Search</label>
+          <input type="search" id="carSearch" placeholder="Search by model or brand" autocomplete="off">
+        </div>
+        <div class="filter-group">
+          <label for="brandFilter">Brand</label>
+          <select id="brandFilter">
+            <option value="all">All Brands</option>
+            <option value="SportLine">SportLine</option>
+            <option value="UrbanX">UrbanX</option>
+            <option value="Velocity">Velocity</option>
+            <option value="Aero">Aero</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="bodyFilter">Body Type</label>
+          <select id="bodyFilter">
+            <option value="all">All Types</option>
+            <option value="Sedan">Sedan</option>
+            <option value="SUV">SUV</option>
+            <option value="Coupe">Coupe</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="fuelFilter">Fuel</label>
+          <select id="fuelFilter">
+            <option value="all">All Fuels</option>
+            <option value="Electric">Electric</option>
+            <option value="Hybrid">Hybrid</option>
+            <option value="Petrol">Petrol</option>
+          </select>
+        </div>
+        <div class="filter-group price-range-wrap">
+          <label for="priceRange">Max Price: <span id="priceRangeValue" class="price-range-value">Any</span></label>
+          <input type="range" id="priceRange" min="40000" max="100000" value="100000" step="5000">
+        </div>
+        <div class="filter-group" style="display:flex;gap:0.5rem;align-items:end;">
+          <select id="sortPrice" aria-label="Sort by">
+            <option value="default">Sort: Relevance</option>
+            <option value="asc">Price: Low → High</option>
+            <option value="desc">Price: High → Low</option>
+            <option value="name">Name: A → Z</option>
+          </select>
+          <button class="btn-reset-filters" id="resetFilters" type="button" aria-label="Reset all filters">Reset</button>
+        </div>
+      </div>
+
+      <!-- Skeleton loaders -->
+      <div class="skeleton-grid" id="carSkeletons" aria-hidden="true">
+        <article class="skeleton-card"></article>
+        <article class="skeleton-card"></article>
+        <article class="skeleton-card"></article>
+        <article class="skeleton-card"></article>
+        <article class="skeleton-card"></article>
+        <article class="skeleton-card"></article>
+      </div>
+
+      <!-- Dynamic car grid (rendered by inventory.js) -->
+      <div class="car-grid hidden" id="carGrid"></div>
+      <p id="emptyState" class="empty-state hidden">No matching cars found. Try changing filters.</p>
+      <div id="paginationWrap" class="pagination"></div>
+    </section>
+
+    <!-- ===== COMPARE (Inline) ===== -->
+    <section class="section section-alt reveal" id="compare">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Compare Cars</h2>
+          <p>Select up to 4 cars and compare specs side by side.</p>
+        </div>
+        <div id="compareTableWrap" class="compare-wrap">
+          <p class="compare-placeholder">Select cars from inventory to start comparison.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FINANCING ===== -->
+    <section class="section container reveal" id="financing">
+      <div class="section-heading">
+        <h2>EMI Financing Calculator</h2>
+        <p>Estimate monthly payment instantly with realistic parameters.</p>
+      </div>
+      <form class="finance-grid" id="emiForm">
+        <label>Vehicle Price ($)
+          <input type="number" id="loanAmount" value="58000" min="1000" required>
+        </label>
+        <label>Down Payment ($)
+          <input type="number" id="downPayment" value="8000" min="0" required>
+        </label>
+        <label>Interest Rate (% per year)
+          <input type="number" id="interestRate" value="8.5" min="0" step="0.1" required>
+        </label>
+        <label>Loan Tenure (months)
+          <input type="number" id="loanMonths" value="60" min="6" required>
+        </label>
+        <button class="btn" type="submit">Calculate EMI</button>
+      </form>
+      <div class="emi-result" id="emiResult" aria-live="polite">Monthly EMI: $0</div>
+      <p class="muted">Finance Partners: HDFC Auto, Axis Wheels, Prime Capital, AutoFund.</p>
+    </section>
+
+    <!-- ===== REVIEWS ===== -->
+    <section class="section section-alt reveal">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Customer Reviews</h2>
+          <p>Real buyer feedback with verified delivery tags.</p>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card hover-lift">
+            <div class="testimonial-head"><div class="avatar">AM</div><div><h4>Arjun Malhotra</h4><p>Verified Delivery</p></div></div>
+            <p class="rating">★★★★★</p>
+            <p>Transparent pricing and zero pressure sales flow. Car arrived in 3 days.</p>
+          </article>
+          <article class="testimonial-card hover-lift">
+            <div class="testimonial-head"><div class="avatar">SK</div><div><h4>Sana Khan</h4><p>Verified Delivery</p></div></div>
+            <p class="rating">★★★★★</p>
+            <p>Comparison tools and EMI calculator helped me choose confidently.</p>
+          </article>
+          <article class="testimonial-card hover-lift">
+            <div class="testimonial-head"><div class="avatar">RV</div><div><h4>Rohan Verma</h4><p>Verified Delivery</p></div></div>
+            <p class="rating">★★★★★</p>
+            <p>Excellent test drive experience. Support team handled every detail.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== RECENTLY VIEWED ===== -->
+    <section class="recently-viewed-section container reveal">
+      <div class="section-heading">
+        <h2>Recently Viewed</h2>
+        <p>Pick up where you left off.</p>
+      </div>
+      <div id="recentlyViewedGrid" class="recently-viewed-grid">
+        <p class="muted">No recently viewed cars yet.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== PROFESSIONAL FOOTER ===== -->
+  <footer class="pro-footer">
+    <div class="container pro-footer-grid">
+      <div>
+        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.3rem;letter-spacing:0.05em;">Carrs Display</h3>
+        <p class="footer-brand-desc">Premium dealership-grade marketplace with transparent deals, verified inventory, and concierge support for modern car buyers.</p>
+        <div class="social-icons">
+          <a href="#" class="social-icon" aria-label="Facebook">f</a>
+          <a href="#" class="social-icon" aria-label="Twitter">𝕏</a>
+          <a href="#" class="social-icon" aria-label="Instagram">ig</a>
+          <a href="#" class="social-icon" aria-label="LinkedIn">in</a>
+          <a href="#" class="social-icon" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="about.html">Leadership</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Inventory</h4>
+        <ul>
+          <li><a href="#inventory">Browse Cars</a></li>
+          <li><a href="compare.html">Compare Models</a></li>
+          <li><a href="#">New Arrivals</a></li>
+          <li><a href="#">Certified Pre-Owned</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Financing</h4>
+        <ul>
+          <li><a href="#financing">EMI Calculator</a></li>
+          <li><a href="#">Loan Pre-Approval</a></li>
+          <li><a href="#">Insurance</a></li>
+          <li><a href="contact.html">Trade-In</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <p>Get the latest deals and new arrivals.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Your email" required aria-label="Email for newsletter">
+          <button type="submit">Subscribe</button>
+        </form>
+        <ul style="margin-top:0.8rem;">
+          <li><a href="contact.html">Contact Support</a></li>
+          <li><a href="contact.html#test-drive">Book Test Drive</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-bottom">&copy; <span id="year"></span> Carrs Display. All rights reserved. | <a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="sitemap.xml">Sitemap</a></p>
+  </footer>
+
+  <!-- Quick View Modal -->
+  <div class="car-modal" id="carModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close="modal"></div>
+    <div class="modal-content">
+      <button class="modal-close" type="button" data-close="modal" aria-label="Close details">&times;</button>
+      <h3 id="modalTitle">Car Details</h3>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+
+  <!-- Mobile CTA -->
+  <a class="mobile-cta" href="contact.html#test-drive">Book Test Drive</a>
+
+  <!-- Scripts (order matters: data → UI → orchestrator) -->
+  <script src="js/navbar.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/carousel.js"></script>
+  <script src="js/inventory.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/compare.js"></script>
+  <script src="js/emi.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

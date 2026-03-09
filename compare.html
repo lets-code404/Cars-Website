@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compare Cars | Carrs Display</title>
+  <meta name="description" content="Compare up to 4 premium cars side by side. View specs, features, and pricing at Carrs Display.">
+  <meta property="og:title" content="Compare Cars | Carrs Display">
+  <meta property="og:description" content="Side-by-side comparison of premium vehicles with detailed specifications.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-compare">
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="index.html">Carrs Display</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="compare.html" aria-current="page">Compare</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchToggle" type="button" aria-expanded="false" aria-controls="navSearch" aria-label="Toggle search">
+          <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l5 5"></path></svg>
+        </button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to light theme">
+          <svg class="icon-svg theme-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle class="sun-core" cx="12" cy="12" r="4.2"></circle>
+            <path class="sun-rays" d="M12 2.5v2.3M12 19.2v2.3M21.5 12h-2.3M4.8 12H2.5M18.7 5.3l-1.7 1.7M7 17l-1.7 1.7M18.7 18.7L17 17M7 7L5.3 5.3"></path>
+            <path class="moon-shape" d="M15.8 3.5a8.5 8.5 0 1 0 4.7 15.6A7.2 7.2 0 1 1 15.8 3.5z"></path>
+          </svg>
+        </button>
+      </div>
+    </nav>
+    <div class="nav-search" id="navSearch">
+      <form class="container nav-search-form" id="navSearchForm" role="search">
+        <label for="navSearchInput" class="sr-only">Search site</label>
+        <input type="search" id="navSearchInput" placeholder="Search cars..." autocomplete="off">
+        <button class="btn btn-sm" type="submit">Go</button>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner reveal">
+      <div class="container">
+        <p class="eyebrow">Vehicle Comparison</p>
+        <h1>Compare Up To 4 Cars Side By Side</h1>
+        <p>Select vehicles and view detailed spec-by-spec comparison.</p>
+      </div>
+    </section>
+
+    <section class="section container reveal">
+      <div id="comparePageContainer"></div>
+      <div style="text-align:center;margin-top:2rem;">
+        <a class="btn btn-ghost" href="index.html#inventory">← Browse More Cars</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pro-footer">
+    <div class="container pro-footer-grid">
+      <div>
+        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.3rem;letter-spacing:0.05em;">Carrs Display</h3>
+        <p class="footer-brand-desc">Premium dealership-grade marketplace with verified inventory and concierge support.</p>
+      </div>
+      <div><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="#">Careers</a></li></ul></div>
+      <div><h4>Inventory</h4><ul><li><a href="index.html#inventory">Browse Cars</a></li><li><a href="compare.html">Compare</a></li></ul></div>
+      <div><h4>Financing</h4><ul><li><a href="index.html#financing">EMI Calculator</a></li></ul></div>
+      <div><h4>Support</h4><ul><li><a href="contact.html">Contact</a></li><li><a href="contact.html#test-drive">Test Drive</a></li></ul></div>
+    </div>
+    <p class="footer-bottom">&copy; <span id="year"></span> Carrs Display. All rights reserved.</p>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+
+  <script src="js/navbar.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/inventory.js"></script>
+  <script src="js/compare.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
